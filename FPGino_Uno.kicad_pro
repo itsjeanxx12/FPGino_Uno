@@ -492,7 +492,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "fpgino_uno.kicad_pro",
+    "filename": "FPGino_Uno.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -665,7 +665,7 @@
         "uuid": "c06d9cd7-0b0f-4959-aa38-3dcdde96180b"
       }
     ],
-    "used_designators": "J1-4",
+    "used_designators": "#PWR1-12,C1-10,J1-4,U1",
     "variants": []
   },
   "sheets": [
